@@ -120,7 +120,7 @@ catalog:
   react-hotkeys-hook: ^5.3.3
   react-i18next: ^17.0.11
   react-redux: 9.3.0
-  react-router: ^8.3.0
+  react-router: ^8.5.1
   redux: 5.0.1
   redux-first-history: ^5.2.0
   rehype-autolink-headings: ^7.1.0
